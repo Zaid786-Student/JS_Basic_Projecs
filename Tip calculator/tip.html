@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tip Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>💰 Tip Calculator</h2>
+    
+    <label for="billAmount">Bill Amount (₹):</label>
+    <input type="number" id="billAmount" placeholder="Enter total bill">
+
+    <label for="tipPercent">Tip Percentage (%):</label>
+    <input type="number" id="tipPercent" placeholder="Enter tip %">
+
+    <button id="calculateBtn">Calculate Tip</button>
+
+    <div class="result">
+      <p>Tip Amount: ₹ <span id="tipAmount">0.00</span></p>
+      <p>Total Bill: ₹ <span id="totalAmount">0.00</span></p>
+    </div>
+  </div>
+
+</body>
+<script src="script.js"></script>
+</html>
