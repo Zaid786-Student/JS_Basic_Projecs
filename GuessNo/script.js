@@ -5,7 +5,7 @@ const restartBtn = document.getElementById('restartBtn')
 const attempts = document.getElementById('attempts')
 const ans = document.getElementById('ans')
 let computerGuess = Math.floor(Math.random()*101 + 1)
-let attemptRemaining = 5;
+let attemptRemaining = 10;
 submitBtn.addEventListener('click', function(){
 
     const textDisplay = parseInt(inputVal.value)
@@ -41,7 +41,8 @@ restartBtn.addEventListener('click', function(){
     submitBtn.disabled = false;
     message.innerText = '';
     inputVal.value = '';
-    attemptRemaining = 5;
+    attemptRemaining = 10;
+    attempts.innerText = `Attempts: ${attemptRemaining}`
     restartBtn.style.display = 'none';
     computerGuess = Math.floor(Math.random()*101 + 1);
 })
