@@ -41,7 +41,7 @@ restartBtn.addEventListener('click', function(){
     submitBtn.disabled = false;
     message.innerText = '';
     inputVal.value = '';
-    attemptRemaining = 0;
+    attemptRemaining = 5;
     restartBtn.style.display = 'none';
     computerGuess = Math.floor(Math.random()*101 + 1);
 })
